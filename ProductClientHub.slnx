@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ProductClientHub.API/ProductClientHub.API.csproj" />
+  <Project Path="ProductClientHub.Communication/ProductClientHub.Communication.csproj" />
+  <Project Path="ProductClientHub.Exceptions/ProductClientHub.Exceptions.csproj" />
+  <Project Path="ProductClientHub.Tests/ProductClientHub.Tests.csproj" />
+</Solution>
